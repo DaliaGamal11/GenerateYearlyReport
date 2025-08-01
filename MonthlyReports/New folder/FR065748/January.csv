@@ -1,0 +1,5 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+941235,"Various paper supplies",115594,23118.8,138713,EUR,2017-01-15
+267735,"IT Support",173802,34760.4,208562,EUR,2017-01-28
+190769,"IT Support",166023,33204.6,199228,USD,2017-01-25
+128338,"Professional Services",195578,39115.6,234694,EUR,2017-01-19

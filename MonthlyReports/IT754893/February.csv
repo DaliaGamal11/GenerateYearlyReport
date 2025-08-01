@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Date,Amount,Tax,Total,Currency
+557178,"Waste management services",2017-02-11,221340,44268,265608,EUR
+559620,"Concierge Services",2017-02-21,224017,44803.4,268820,RON

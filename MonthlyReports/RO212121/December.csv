@@ -1,0 +1,5 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+657378,"IT Support",14992,2998.4,17990.4,CAD,2017-12-09
+403951,"Various paper supplies",14378,2875.6,17253.6,EUR,2017-12-22
+446576,"Various paper supplies",21202,4240.4,25442.4,RON,2017-12-02
+343153,"Various paper supplies",206809,41361.8,248171,RON,2017-12-09

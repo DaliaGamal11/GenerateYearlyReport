@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+502416,"Various paper supplies",39400,7880,47280,CAD,2017-05-05
+709099,"Beverages and Catering",41341,8268.2,49609.2,RON,2017-05-21

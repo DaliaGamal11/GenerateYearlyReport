@@ -1,0 +1,5 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+352433,"IT Support",131723,26344.6,158068,USD,2017-06-19
+339420,"Waste management services",114569,22913.8,137483,CAD,2017-06-20
+300797,"Concierge Services",262124,52424.8,314549,CAD,2017-06-01
+365427,"Waste management services",36501,7300.2,43801.2,USD,2017-06-03

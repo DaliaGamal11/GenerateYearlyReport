@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+848130,"Professional Services",154170,30834,185004,USD,2017-09-12
+568329,"IT Support",277323,55464.6,332788,EUR,2017-09-11

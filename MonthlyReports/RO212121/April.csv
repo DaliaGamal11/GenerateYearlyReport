@@ -1,0 +1,5 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+131970,"Professional Services",299146,59829.2,358975,RON,2017-04-16
+122681,"Professional Services",97937,19587.4,117524,EUR,2017-04-20
+717505,"Beverages and Catering",23366,4673.2,28039.2,USD,2017-04-19
+450083,"IT Support",110569,22113.8,132683,USD,2017-04-16

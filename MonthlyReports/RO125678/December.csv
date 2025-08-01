@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+543316,"Beverages and Catering",109984,21996.8,131981,EUR,2017-12-15
+848348,"Concierge Services",241212,48242.4,289454,USD,2017-12-13
+840784,"Professional Services",81649,16329.8,97978.8,RON,2017-12-02

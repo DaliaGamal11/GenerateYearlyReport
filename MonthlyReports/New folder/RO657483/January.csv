@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+527896,"Various paper supplies",100735,20147,120882,EUR,2017-01-09
+387494,"Waste management services",270293,54058.6,324352,RON,2017-01-20

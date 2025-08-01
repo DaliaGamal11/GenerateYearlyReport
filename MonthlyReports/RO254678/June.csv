@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+752867,"Waste management services",177310,35462,212772,EUR,2017-06-12
+964805,"Beverages and Catering",187628,37525.6,225154,USD,2017-06-09

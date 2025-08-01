@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+599607,"Professional Services",183490,36698,220188,CAD,2017-05-27
+706094,"Various paper supplies",261516,52303.2,313819,USD,2017-05-21
+998565,"Various paper supplies",203987,40797.4,244784,CAD,2017-05-18

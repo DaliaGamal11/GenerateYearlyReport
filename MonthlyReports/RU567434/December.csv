@@ -1,0 +1,5 @@
+InvoiceNumber,Item,Date,Amount,Tax,Total,Currency
+358406,"Concierge Services",2017-12-13,11687,2337.4,14024.4,USD
+781367,"Beverages and Catering",2017-12-01,25446,5089.2,30535.2,RON
+907913,"Various paper supplies",2017-12-27,246637,49327.4,295964,CAD
+140859,"Professional Services",2017-12-18,64871,12974.2,77845.2,RON

@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+931590,"Waste management services",23135,4627,27762,RON,2017-02-22
+533191,"Professional Services",118541,23708.2,142249,RON,2017-02-28
+590508,"IT Support",221256,44251.2,265507,USD,2017-02-16

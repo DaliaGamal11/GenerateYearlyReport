@@ -1,0 +1,4 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+759689,"Waste management services",269742,53948.4,323690,EUR,2017-12-17
+986349,"Beverages and Catering",35199,7039.8,42238.8,CAD,2017-12-25
+487592,"Professional Services",275105,55021,330126,RON,2017-12-15

@@ -1,0 +1,3 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+531308,"Concierge Services",149292,29858.4,179150,EUR,2017-09-09
+534354,"IT Support",189524,37904.8,227429,USD,2017-09-18

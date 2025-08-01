@@ -1,0 +1,6 @@
+InvoiceNumber,Item,Amount,Tax,Total,Currency,Date
+628288,"Concierge Services",22233,4446.6,26679.6,RON,2017-11-14
+461444,"Waste management services",70641,14128.2,84769.2,USD,2017-11-16
+968974,"Waste management services",229634,45926.8,275561,EUR,2017-11-07
+552609,"Beverages and Catering",74234,14846.8,89080.8,USD,2017-11-14
+255901,"Various paper supplies",54005,10801,64806,EUR,2017-11-20
